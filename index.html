@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elektrikeren Drammen — Et trygt valg</title>
+  <meta name="description" content="Elektrikeren Drammen AS — din lokale elektriker i Drammen. Installasjoner, feilsøking, elbillading og smarthus.">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #1a1a2e;
+      --text: #f0f0f0;
+      --accent: #e2b53a;
+      --muted: #8a8aa0;
+    }
+
+    body {
+      font-family: 'Schibsted Grotesk', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: clamp(2rem, 8vw, 6rem) 1.5rem;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      padding: 0.4rem 1.2rem;
+      border: 1px solid var(--accent);
+      border-radius: 100px;
+      font-size: 0.85rem;
+      color: var(--accent);
+      letter-spacing: 0.05em;
+      margin-bottom: 2rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 6vw, 4rem);
+      font-weight: 700;
+      line-height: 1.1;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 span {
+      color: var(--accent);
+    }
+
+    .hero p {
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+      color: var(--muted);
+      max-width: 540px;
+      margin-bottom: 2.5rem;
+      line-height: 1.6;
+    }
+
+    .hero-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 1rem 2rem;
+      background: var(--accent);
+      color: var(--bg);
+      font-weight: 600;
+      font-size: 1rem;
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: opacity 0.2s;
+    }
+
+    .hero-cta:hover { opacity: 0.85; }
+
+    .hero-contact {
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .hero-contact a {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--muted);
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <span class="hero-badge">Elektriker i Drammen</span>
+    <h1>Elektrikeren Drammen.<br><span>Et trygt valg.</span></h1>
+    <p>Vi hjelper deg med alt fra elektriske installasjoner og feilsøking til elbillading og smarthus. Lokalt forankret siden oppstart.</p>
+    <a href="tel:+4790699987" class="hero-cta">Ring oss: 906 99 987</a>
+    <p class="hero-contact">
+      <a href="mailto:ole@edra.no">ole@edra.no</a> · Sophie Amalies vei 91, 3031 Drammen
+    </p>
+  </section>
+  <footer>Nettside levert av <a href="https://dmarketing.no">Dietrichs Marketing</a></footer>
+</body>
+</html>
